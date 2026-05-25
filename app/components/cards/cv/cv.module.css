@@ -1,0 +1,25 @@
+/* Experiences Cards - Theme */
+.cardExperiences {
+  --label-bg: rgba(90, 207, 196, 0.2);
+  --label-text: #0d8875;
+  --label-border: var(--label-text);
+}
+
+.dark .cardExperiences {
+  --label-bg: rgba(0, 213, 190, 0.1);
+  --label-text: #5eead4;
+  --label-border: var(--label-text);
+}
+
+/* Training Cards - Theme */
+.cardTraining {
+  --label-bg: rgba(90, 131, 207, 0.2);
+  --label-text: #0d5788;
+  --label-border: var(--label-text);
+}
+
+.dark .cardTraining {
+  --label-bg: rgba(1, 71, 201, 0.2);
+  --label-text: #b39b4e;
+  --label-border: var(--label-text);
+}
